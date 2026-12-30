@@ -1,0 +1,13 @@
+name: SuTeamBag
+version: '${version}'
+main: com.suteambag.SuTeamBag
+api-version: '26.3'
+description: 组队共用背包插件
+commands:
+  stbag:
+    description: 打开组队共用背包
+    usage: /stbag [create|join|accept|deny|requests|code|rename|kick|delete|leave|list|open|forcedelete|backup|backups|restore]
+permissions:
+  suteambag.admin:
+    description: 允许使用管理员命令(backup/restore)
+    default: op
